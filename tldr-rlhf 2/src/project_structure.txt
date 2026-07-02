@@ -1,0 +1,73 @@
+.
+├── __init__.py
+├── __pycache__
+│   └── __init__.cpython-310.pyc
+├── common
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-310.pyc
+│   │   ├── generation.cpython-310.pyc
+│   │   ├── logging_utils.cpython-310.pyc
+│   │   ├── logprobs.cpython-310.pyc
+│   │   └── masking.cpython-310.pyc
+│   ├── generation.py
+│   ├── logging_utils.py
+│   ├── logprobs.py
+│   └── masking.py
+├── data
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-310.pyc
+│   │   ├── comparisons.cpython-310.pyc
+│   │   ├── imdb_testbed.cpython-310.pyc
+│   │   └── tldr.cpython-310.pyc
+│   ├── comparisons.py
+│   ├── imdb_testbed.py
+│   └── tldr.py
+├── dpo
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-310.pyc
+│   │   ├── loss.cpython-310.pyc
+│   │   └── train.cpython-310.pyc
+│   ├── loss.py
+│   └── train.py
+├── evaluation
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-310.pyc
+│   │   ├── compare.cpython-310.pyc
+│   │   └── metrics.cpython-310.pyc
+│   ├── compare.py
+│   └── metrics.py
+├── ppo
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-310.pyc
+│   │   ├── gae.cpython-310.pyc
+│   │   ├── loss.cpython-310.pyc
+│   │   ├── rollout.cpython-310.pyc
+│   │   └── train.cpython-310.pyc
+│   ├── gae.py
+│   ├── loss.py
+│   ├── rollout.py
+│   └── train.py
+├── project_structure.txt
+├── reward
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-310.pyc
+│   │   ├── loss.cpython-310.pyc
+│   │   ├── model.cpython-310.pyc
+│   │   └── train.cpython-310.pyc
+│   ├── loss.py
+│   ├── model.py
+│   └── train.py
+└── sft
+    ├── __init__.py
+    ├── __pycache__
+    │   ├── __init__.cpython-310.pyc
+    │   └── train.cpython-310.pyc
+    └── train.py
+
+16 directories, 55 files
